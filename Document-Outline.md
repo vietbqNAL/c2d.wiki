@@ -4,7 +4,7 @@ Welcome to the c2d wiki!
 ## 🧷 General Information
 - **Function Name**: [Name of the business function]
 - **Source File**: `[FILENAME].CBL`
-- **Last Updated**: [YYYY-MM-DD]
+- **Created**: [YYYY-MM-DD]
 
 ---
 
